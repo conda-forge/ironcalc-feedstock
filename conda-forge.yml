@@ -16,14 +16,14 @@ workflow_settings:
   # pr-artifacts smoke-test workflow on linux + osx where the build
   # tree is clean.
   store_build_artifacts:
-    - platform:
-        - linux_64
-        - linux_aarch64
-        - linux_ppc64le
-        - osx_64
-        - osx_arm64
+  - platform:
+    - linux_64
+    - linux_aarch64
+    - linux_ppc64le
+    - osx_64
+    - osx_arm64
         #- win_64
-      value: false
+    value: false
 provider:
   linux_aarch64: default
   osx_arm64: default
@@ -33,6 +33,6 @@ provider:
 test: native_and_emulated
 bot:
   automerge: true
-  inspection: update-grayskull
+  inspection: update
   check_solvable: true
   run_deps_from_wheel: true
