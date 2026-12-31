@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.9.1"
+  version: "0.10.0"
 
 package:
   name: ironcalc
@@ -10,7 +10,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/i/ironcalc/ironcalc-${{ version }}.tar.gz
-    sha256: 1f6b641b9fb2cf262000c3e078338709c42ff6264f809605ade18ec27d891f94
+    sha256: 42b21bdd87507b6163424841f0fad48d1e748a54a13352dfd939f0870d34bcde
 
 build:
   number: 0
